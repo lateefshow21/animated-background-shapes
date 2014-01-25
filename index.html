@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shapes BG</title>
+  <style>
+    body, html { margin: 0; height: 100%; overflow: hidden; background: #667eea; }
+    .shape { position: absolute; background: rgba(255,255,255,0.1); border-radius: 50%; animation: float 6s infinite; }
+    .shape:nth-child(1) { width: 100px; height: 100px; top: 20%; left: 10%; animation-delay: 0s; }
+    .shape:nth-child(2) { width: 150px; height: 150px; top: 50%; right: 15%; animation-delay: 2s; }
+    @keyframes float { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-40px) rotate(180deg); } }
+  </style>
+</head>
+<body>
+  <div class="shape"></div>
+  <div class="shape"></div>
+</body>
+</html>
